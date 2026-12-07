@@ -1,8 +1,8 @@
 # Hi 👋 My name is Brittany Ellich
 
-## Senior Software Engineer
+## Staff Software Engineer
 
-I'm a senior all-end software engineer with experience at consulting firms, startups, and big tech companies.
+I'm a staff all-end software engineer with experience at consulting firms, startups, and big tech companies.
 
 * I'm based in Portland, Oregon, USA
 * See [my website at brittanyellich.com](https://brittanyellich.com)
