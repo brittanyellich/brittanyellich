@@ -7,7 +7,7 @@ I'm a senior all-end software engineer with experience at consulting firms, star
 * I'm based in Portland, Oregon, USA
 * See [my website at brittanyellich.com](https://brittanyellich.com)
 * Check out [my newsletter at The Balanced Engineer](https://balancedengineer.com)
-* I'm currently working on this website, GitHub!
+* I'm currently working at Bluesky on atproto!
 * I'm learning and [contributing it to my digital garden of notes](https://brittanyellich.com/notes)
 
 ### Socials
